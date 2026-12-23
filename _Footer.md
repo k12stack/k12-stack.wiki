@@ -1,0 +1,1 @@
+K12 Stack is free, open-source software in development and pilot. Please don't post real student, staff or district records. [Report a security problem privately](https://github.com/k12stack/k12-stack/blob/main/SECURITY.md).
