@@ -10,7 +10,7 @@ A district downloads it, runs its own copy, keeps its own data and can change an
 
 | If you want to | Go to |
 |---|---|
-| Click around and see it work | [Try the demo](https://github.com/k12stack/k12-stack/wiki/Try-the-demo) |
+| Choose a role and see that person's day | [Try the demo](https://github.com/k12stack/k12-stack/wiki/Try-the-demo) |
 | Find the part that matches your job | [Find your stack](https://github.com/k12stack/k12-stack/wiki/Find-your-stack) |
 | Know what "free" covers and what it doesn't | [What free means](https://github.com/k12stack/k12-stack/wiki/What-free-means) |
 | Decide whether your district could try it | [Is it ready for my district?](https://github.com/k12stack/k12-stack/wiki/Is-it-ready-for-my-district) |
