@@ -1,10 +1,10 @@
 # Welcome to K12 Stack
 
-K12 Stack is free, open-source software for the work that keeps schools running: work orders, facility rentals, bond projects, purchasing, HR, student records, safety and more. Each part is called a **stack**. The stacks share one sign-in and one set of records, so work passes from one office to the next without being typed twice.
+K12 Stack is free, open-source software for the work that keeps schools running: work orders, facility rentals, bond projects, purchasing, HR, classrooms, student records, safety and more. Families and students have their own side of it. Each part is called a **stack**. The stacks share one sign-in and one set of records, so work passes from one office to the next without being typed twice.
 
 A district downloads it, runs its own copy, keeps its own data and can change anything in it. There is no per-seat license and no renewal.
 
-**Where it stands:** K12 Stack is in development and pilot, and it is built for Texas districts first. The public demo runs on a made-up district. Please don't put real student, staff or district records in it.
+**Where it stands:** K12 Stack is in development and pilot, and it is built for Texas districts first. The public demo runs on a made-up district, sign-ups for real districts are closed for now, and payments are practice only: no real money moves. Please don't put real student, staff or district records in it.
 
 ## Start here
 
@@ -12,6 +12,8 @@ A district downloads it, runs its own copy, keeps its own data and can change an
 |---|---|
 | Choose a role and see that person's day | [Try the demo](https://github.com/k12stack/k12-stack/wiki/Try-the-demo) |
 | Find the part that matches your job | [Find your stack](https://github.com/k12stack/k12-stack/wiki/Find-your-stack) |
+| See what parents and students see | [For families](https://github.com/k12stack/k12-stack/wiki/For-families) and [For students](https://github.com/k12stack/k12-stack/wiki/For-students) |
+| Try setting up a practice district | [Start your district](https://github.com/k12stack/k12-stack/wiki/Start-your-district) |
 | Know what "free" covers and what it doesn't | [What free means](https://github.com/k12stack/k12-stack/wiki/What-free-means) |
 | Decide whether your district could try it | [Is it ready for my district?](https://github.com/k12stack/k12-stack/wiki/Is-it-ready-for-my-district) |
 | Set up a copy with your IT team | [Set up your own copy](https://github.com/k12stack/k12-stack/wiki/Set-up-your-own-copy) |
