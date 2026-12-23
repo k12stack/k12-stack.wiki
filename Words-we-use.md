@@ -10,13 +10,19 @@
 | **Separation of duties** | The person who creates something can't be the one who approves it. |
 | **Role** | What a person may do in a department, from Clerk up to Director. |
 | **Hat** | One of the roles held by a person who has more than one. You switch hats to change what you're acting as. |
-| **System Architect** | The person who sets up the structure: offices, roles and connections. This role never approves anything. |
+| **System Architect** | The person who sets up the structure: offices, roles and connections. This role never approves anything. Every district keeps [two](https://github.com/k12stack/k12-stack/wiki/Two-System-Architects). |
 | **Check card** | A card that walks through each rule on a decision, shows what passed and what needs a look, then recommends. A person still decides. |
 | **Contract review** | A check of a contract before anyone signs it: blanks, mismatches, purchasing rules and Texas law, with the source beside each legal check. It supports your counsel and doesn't replace them. |
+| **Forecast** | The budget carried forward several years with the district's own numbers. K12 Stack supplies none of them. |
+| **Capital plan** | What the buildings need, fitted to the money there is, year by year. |
+| **Sealed bid** | An offer from a vendor that staff can't read until the deadline has passed and two people open it. |
 | **Legal hold** | A lock that stops records from being destroyed while a request, lawsuit or audit is open. |
 | **Sealed** | Locked with a digital fingerprint, so any later change would show. |
 | **Demo district** | A made-up district with made-up people, used for testing and screenshots. |
+| **Practice district** | A private district you set up yourself with made-up data. It is deleted after seven days and never becomes a real one. |
+| **Practice payment** | A payment screen where no real money moves and no card is asked for. |
 | **Live** | Built and working in the demo. It doesn't mean ready for a district's real records. |
+| **API** | A way for one program to read from another. It's off until a System Architect turns it on. |
 | **Open source** | The code is public, and anyone may use, study, change and share it under the license. |
 | **Pull request** | A proposed change to the code or the documents, open for review before it goes in. |
 
