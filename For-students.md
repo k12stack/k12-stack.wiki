@@ -19,6 +19,15 @@ Students have their own side of K12 Stack, on the website and in the iPhone app:
 - If a teacher returns it, fix it and turn it in again.
 - Some quizzes are timed. The clock shows while you work.
 
+## What your teacher can add
+
+These are on the website for now.
+
+- **Pages that open later:** some say **Not open yet** and tell you what opens them.
+- **Late work:** if your district takes points off, you see how many.
+- **A score left out:** your class page says so when a low score doesn't count.
+- **Marks and a recording:** once you can see the grade, or when the work comes back, you can see what your teacher wrote on it and listen to what they said.
+
 Students and staff can't message each other in K12 Stack.
 
 ## Signing in
