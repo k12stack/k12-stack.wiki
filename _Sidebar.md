@@ -5,6 +5,7 @@
 **For district staff**
 - [Try the demo](https://github.com/k12stack/k12-stack/wiki/Try-the-demo)
 - [Find your stack](https://github.com/k12stack/k12-stack/wiki/Find-your-stack)
+- [What each stack does](https://github.com/k12stack/k12-stack/wiki/What-each-stack-does)
 - [Start your district](https://github.com/k12stack/k12-stack/wiki/Start-your-district)
 - [What free means](https://github.com/k12stack/k12-stack/wiki/What-free-means)
 - [Is it ready for my district?](https://github.com/k12stack/k12-stack/wiki/Is-it-ready-for-my-district)
@@ -14,6 +15,21 @@
 **For families and students**
 - [For families](https://github.com/k12stack/k12-stack/wiki/For-families)
 - [For students](https://github.com/k12stack/k12-stack/wiki/For-students)
+
+**For the business office**
+- [Payroll and bills](https://github.com/k12stack/k12-stack/wiki/Payroll-and-bills)
+- [Bank and tax files](https://github.com/k12stack/k12-stack/wiki/Bank-and-tax-files)
+- [Reports](https://github.com/k12stack/k12-stack/wiki/Reports)
+
+**For Human Resources and employees**
+- [Hiring many people at once](https://github.com/k12stack/k12-stack/wiki/Hiring-many-people)
+- [Contract season](https://github.com/k12stack/k12-stack/wiki/Contract-season)
+- [Pay plans](https://github.com/k12stack/k12-stack/wiki/Pay-plans)
+- [Service records and job descriptions](https://github.com/k12stack/k12-stack/wiki/Service-records-and-job-descriptions)
+- [My job and my pay](https://github.com/k12stack/k12-stack/wiki/My-job-and-my-pay)
+
+**For teachers**
+- [Everyday grading](https://github.com/k12stack/k12-stack/wiki/Everyday-grading)
 
 **How it works**
 - [Your Dashboard and goals](https://github.com/k12stack/k12-stack/wiki/Your-Dashboard-and-goals)
