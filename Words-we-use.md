@@ -14,6 +14,10 @@
 | **Check card** | A card that walks through each rule on a decision, shows what passed and what needs a look, then recommends. A person still decides. |
 | **Contract review** | A check of a contract before anyone signs it: blanks, mismatches, purchasing rules and Texas law, with the source beside each legal check. It supports your counsel and doesn't replace them. |
 | **Forecast** | The budget carried forward several years with the district's own numbers. K12 Stack supplies none of them. |
+| **Contract season** | The weeks each year when a district decides whose contract to renew, and gets them signed. |
+| **Pay plan** | What each job pays for a school year, by steps or ranges. The Board adopts it before pay rates are made from it. |
+| **Service record** | The years a person has worked, here and in other districts. |
+| **Pay run** | One payday for one group of employees: figured, checked, approved and released. |
 | **Capital plan** | What the buildings need, fitted to the money there is, year by year. |
 | **Sealed bid** | An offer from a vendor that staff can't read until the deadline has passed and two people open it. |
 | **Legal hold** | A lock that stops records from being destroyed while a request, lawsuit or audit is open. |
