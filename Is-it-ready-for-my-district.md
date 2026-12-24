@@ -14,7 +14,9 @@
 
 - **Real records.** Keep student, staff and vendor records out of the demo and out of any cloud test copy. The design is for a district's live records to sit on the district's own server.
 - **Payments.** Fees, lunch money and other payments are practice only. No real money moves, and no card is asked for.
-- **State reporting.** No state collection, such as PEIMS, is built yet, so keep your current reporting.
+- **Payroll.** Nobody is paid from K12 Stack today. A real district can't release pay here until it has run beside its old system and the chief over Payroll turns it on.
+- **Bank and tax files.** They work only with made-up numbers, and no bank or agency has tested them. Full Social Security, tax ID and bank numbers are off in every real district. [Bank and tax files](https://github.com/k12stack/k12-stack/wiki/Bank-and-tax-files) says why.
+- **State reporting.** No collection for the Texas Education Agency, such as PEIMS, is built yet, so keep your current reporting. Transportation has worksheets for its State reports, which a person types in.
 - **Legal reliance.** Screens cite the law or policy behind a rule, but K12 Stack is not legal advice. Some rules are marked for legal review, and your counsel decides. The contract review checks still need a lawyer's review too.
 
 ## Questions to settle before a pilot
