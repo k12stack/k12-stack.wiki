@@ -6,7 +6,7 @@ Parents and guardians have their own side of K12 Stack, on the website and in th
 
 ## What you can see for each child
 
-- **Grades and report cards:** what teachers have posted.
+- **Grades and report cards:** what teachers have posted. If points came off for lateness, or a low score was left out, it says so. Once you can see a grade, you can also see the teacher's marks and hear a recorded comment. These are on the website for now.
 - **Attendance:** absences, and notices about them.
 - **Messages:** write to your child's current teachers.
 - **Calendar and school news:** what is coming up at the school.
