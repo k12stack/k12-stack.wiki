@@ -12,6 +12,11 @@ A district downloads it, runs its own copy, keeps its own data and can change an
 |---|---|
 | Choose a role and see that person's day | [Try the demo](https://github.com/k12stack/k12-stack/wiki/Try-the-demo) |
 | Find the part that matches your job | [Find your stack](https://github.com/k12stack/k12-stack/wiki/Find-your-stack) |
+| Read more about any one stack | [What each stack does](https://github.com/k12stack/k12-stack/wiki/What-each-stack-does) |
+| Run payroll, pay bills or build a report | [Payroll and bills](https://github.com/k12stack/k12-stack/wiki/Payroll-and-bills), [Bank and tax files](https://github.com/k12stack/k12-stack/wiki/Bank-and-tax-files) and [Reports](https://github.com/k12stack/k12-stack/wiki/Reports) |
+| Hire, renew contracts or plan next year's pay | [Hiring many people at once](https://github.com/k12stack/k12-stack/wiki/Hiring-many-people), [Contract season](https://github.com/k12stack/k12-stack/wiki/Contract-season) and [Pay plans](https://github.com/k12stack/k12-stack/wiki/Pay-plans) |
+| See your own contract, job and pay | [My job and my pay](https://github.com/k12stack/k12-stack/wiki/My-job-and-my-pay) |
+| Grade every day | [Everyday grading](https://github.com/k12stack/k12-stack/wiki/Everyday-grading) |
 | See what parents and students see | [For families](https://github.com/k12stack/k12-stack/wiki/For-families) and [For students](https://github.com/k12stack/k12-stack/wiki/For-students) |
 | Try setting up a practice district | [Start your district](https://github.com/k12stack/k12-stack/wiki/Start-your-district) |
 | Know what "free" covers and what it doesn't | [What free means](https://github.com/k12stack/k12-stack/wiki/What-free-means) |
