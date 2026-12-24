@@ -31,7 +31,8 @@ Each list builds on the ones before it, so this order saves rework.
 1. **Places:** Schools and buildings, then the Org chart.
 2. **People:** Job titles, Staff and accounts, Work calendars, Credential types, Positions, Clearances, Employees already on staff, Pay rates, then Employment contracts. Someone who works at two campuses gets a row for each.
 3. **Students:** Students, Parents and guardians, School year and grading periods, Courses, Classes, then Class rosters. Teachers see their classes once these are in.
-4. **After that:** Lunch account balances, Fees and fines, School events, Devices, and the transportation sheets.
+4. **Hiring and pay plans, if you use them:** Years of service, Pay plans, Job descriptions, Open jobs from the old system, then Applicants from the old system. These are on the website under **Human Resource, Import**, and not on the setup board. All but the applicants wait for a second person.
+5. **Everything else:** Lunch account balances, Fees and fines, School events, Devices, and the transportation sheets.
 
 The first three in that last group are new sheets for the family and student side.
 
