@@ -14,6 +14,10 @@ The same screen tells you what to settle first, such as an office they lead, app
 
 Payroll is told, the position opens so you can hire, and Technology gets a ticket to collect devices.
 
+## When they resign themselves
+
+An employee can resign or retire on the website, under **Employee, My job**. It goes to Human Resources, and they can take it back until someone answers. When Human Resources accepts it under **Contracts**, the last day is recorded and access ends at the end of that day, the same as above. If that day has already passed, access ends right away.
+
 ## When it can't wait
 
 - **End access now** is for a dismissal. The person is signed out everywhere at once, and the reason is recorded.
