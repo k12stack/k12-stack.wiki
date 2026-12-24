@@ -17,15 +17,15 @@ Start from the work you do. Each row names the stack and one thing to try in the
 
 | Your work | Stack | Try this in the demo |
 |---|---|---|
-| Purchasing, sealed bids, contract review, accounts payable, budget, forecast, payroll, general ledger | Business and Finance | As the AP Clerk, try to approve an invoice. As the Finance chief, open Forecast |
+| Purchasing, sealed bids, contract review, accounts payable, budget, forecast, payroll, general ledger, reports | Business and Finance | As the AP Clerk, try to approve an invoice. As the AP Manager, open Reports |
 | Improvement plans, grants, federal programs | Planning and Funding | As the Director of Planning and Accountability, approve the plan that is waiting, then try to edit a goal |
 
 ## People
 
 | Your work | Stack | Try this in the demo |
 |---|---|---|
-| Hiring, positions, pay rates, second jobs and extra duty, time clock, credentials, leave, last days | Human Resource | Be the teacher and open My HR to see how mid-year pay was figured |
-| Your own pay, absences, training, requests, tech tickets and forms | Employee | Be the Substitute and accept a job |
+| Hiring, positions, contracts, pay plans, pay rates, service records, job descriptions, second jobs and extra duty, time clock, credentials, leave, last days | Human Resource | As the Director of Human Resources, open Hiring desk and find the offer that is waiting |
+| Your own pay, contract, job description, absences, training, requests, tech tickets and forms. Staffing, for supervisors | Employee | As the Teacher, open My job and read the contract that is waiting |
 
 **Looking for the public job board?** It's on the website, at [k12stack.org/jobs](https://www.k12stack.org/jobs), and not in the iPhone app. It's built to show openings from every district on K12 Stack. The postings there now are samples from the made-up district, so nobody is hiring for them.
 
@@ -47,6 +47,8 @@ Start from the work you do. Each row names the stack and one thing to try in the
 | Messages to staff and families, alerts | Communications | As the Communications Specialist, send the picture day message: it waits for the Director |
 
 **Families and students** have their own side. See [For families](https://github.com/k12stack/k12-stack/wiki/For-families) and [For students](https://github.com/k12stack/k12-stack/wiki/For-students).
+
+For more on any row, read [What each stack does](https://github.com/k12stack/k12-stack/wiki/What-each-stack-does).
 
 Under all of them is **Core**: sign-in with a second step, people, the org chart, approval paths, settings, signatures, backups and the audit log.
 
